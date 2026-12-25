@@ -1,0 +1,6 @@
+{
+  "name": "Monsoon Dash",
+  "description": "A midnight Mumbai 3D endless runner where you pilot an iconic autorickshaw through neon-lit monsoon streets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
